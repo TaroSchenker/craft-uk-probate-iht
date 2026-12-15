@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.0.0",
+  "taxYear": "2026/27",
+  "currency": "GBP",
+  "currencySymbol": "£",
+  "statutory": {
+    "nilRateBand": 325000,
+    "residenceNilRateBand": 175000,
+    "maxCombinedCoupleAllowance": 1000000,
+    "rnrbTaperThreshold": 2000000,
+    "rnrbTaperRatio": 0.5,
+    "rnrbTaperDescription": "£1 of Residence Nil-Rate Band lost for every £2 of net estate over £2,000,000",
+    "standardRate": 0.4,
+    "reducedCharityRate": 0.36,
+    "charityBaselineThreshold": 0.1,
+    "charityBaselineRule": "Schedule 1A IHTA 1984: charitable legacy at least 10% of the baseline amount (net estate plus 7-year gifts minus spouse/civil partner exemption minus available Nil-Rate Band, before deducting charity gift and excluding RNRB).",
+    "exceptedLowValueLimit": 325000,
+    "exceptedExemptGrossLimit": 3000000,
+    "exceptedGiftsLimit": 250000,
+    "iht407SeparateListingThreshold": 1500,
+    "govUkProfessionalValuationGuide": 1500,
+    "valuationBasis": "Section 160 Inheritance Tax Act 1984: Open Market Value at date of death.",
+    "deadlines": {
+      "ihtPaymentMonths": 6,
+      "iht400FilingMonths": 12,
+      "recordRetentionYears": 20
+    }
+  },
+  "schedules": [
+    {
+      "code": "IHT405",
+      "title": "Houses, land, buildings and interests in land",
+      "category": "Property",
+      "thresholdNote": "Report Open Market Value at date of death (s.160 IHTA 1984); deduct share for joint ownership where applicable.",
+      "valuationGuidance": "Independent RICS Red Book or formal probate valuation recommended where estate may pay IHT or property value is uncertain."
+    },
+    {
+      "code": "IHT407",
+      "title": "Household and personal goods (chattels, jewellery, art, vehicles)",
+      "category": "Chattels & Jewellery",
+      "thresholdNote": "List any single item of jewellery, watches, fine art, antiques, or collections worth £1,500 or more separately.",
+      "valuationGuidance": "GOV.UK advises executors may obtain a professional valuation for items worth over £1,500 at date-of-death Open Market Value."
+    },
+    {
+      "code": "IHT406",
+      "title": "Bank and building society accounts and National Savings",
+      "category": "Savings & Cash",
+      "thresholdNote": "Include date-of-death balances plus accrued interest up to the date of death across sole and joint accounts.",
+      "valuationGuidance": "Use formal date-of-death balance letters issued by each bank, building society, or NS&I."
+    },
+    {
+      "code": "IHT411",
+      "title": "Listed stocks and shares",
+      "category": "Investments",
+      "thresholdNote": "Value quoted UK shares using the statutory quarter-up rule from the London Stock Exchange Daily Official List at date of death.",
+      "valuationGuidance": "Obtain date-of-death probate valuation schedules from stockbrokers, fund platforms, or registrars."
+    },
+    {
+      "code": "IHT403",
+      "title": "Gifts and other transfers of value",
+      "category": "7-Year Gifts",
+      "thresholdNote": "Report chargeable gifts made within 7 years before death; estates with gifts over £250,000 require a full IHT400 return.",
+      "valuationGuidance": "Account for annual exemptions (£3,000 per tax year) and verify any taper relief or reservation of benefit rules."
+    },
+    {
+      "code": "IHT419",
+      "title": "Debts owed by the deceased and funeral expenses",
+      "category": "Liabilities",
+      "thresholdNote": "Deduct legally enforceable mortgages, utility arrears, unpaid tax, and reasonable funeral expenses from gross estate.",
+      "valuationGuidance": "Retain invoices and creditor statements for HMRC verification; post-death administration costs are not deductible for IHT."
+    }
+  ],
+  "oglDatasets": {
+    "licence": "Open Government Licence v3.0",
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "probateDelays": {
+      "sourceTitle": "Family Court Statistics Quarterly: April to June 2026",
+      "publisher": "Ministry of Justice",
+      "releaseDate": "2026-09-24",
+      "releaseQuarter": "2026-Q2",
+      "openCaseloadTotal": 47003,
+      "openCaseloadWorkable": 22775,
+      "openCaseloadNonWorkable": 24228,
+      "openCaseloadPersonal": 25847,
+      "openCaseloadSolicitor": 21156,
+      "grantsAll": 71076,
+      "allSubmissionMeanWeeks": 6.334,
+      "allSubmissionMedianWeeks": 1.143,
+      "channels": [
+        {
+          "label": "Digital — Not stopped",
+          "grants": 44243,
+          "meanWeeks": 1.498,
+          "medianWeeks": 0.857
+        },
+        {
+          "label": "Digital — Stopped",
+          "grants": 14995,
+          "meanWeeks": 13.006,
+          "medianWeeks": 7
+        },
+        {
+          "label": "Paper — Not stopped",
+          "grants": 6645,
+          "meanWeeks": 8.472,
+          "medianWeeks": 5.857
+        },
+        {
+          "label": "Paper — Stopped",
+          "grants": 5193,
+          "meanWeeks": 25.533,
+          "medianWeeks": 18.857
+        }
+      ]
+    },
+    "emptyHomesClassF": {
+      "sourceTitle": "Council Taxbase: Local Authority Level Data for 2026",
+      "publisher": "Ministry of Housing, Communities and Local Government (MHCLG)",
+      "releaseDate": "2026-11-18",
+      "referenceDate": "2026-10-05",
+      "councilCount": 296,
+      "nationalClassF2026": 125156,
+      "nationalDwellings2026": 26026564,
+      "ratePer1000": 4.81,
+      "previous2025ClassF": 124064,
+      "yoyChangePct": 0.88,
+      "postGrantExemptMonths": 6,
+      "statutoryOrder": "Council Tax (Exempt Dwellings) Order 1992 (SI 1992/558, Class F)",
+      "top5CouncilsByRatePer1000": [
+        {
+          "name": "Worthing",
+          "region": "South East",
+          "classF": 495,
+          "dwellings": 52288,
+          "ratePer1000": 9.47
+        },
+        {
+          "name": "Rother",
+          "region": "South East",
+          "classF": 444,
+          "dwellings": 47316,
+          "ratePer1000": 9.38
+        },
+        {
+          "name": "Adur",
+          "region": "South East",
+          "classF": 250,
+          "dwellings": 29475,
+          "ratePer1000": 8.48
+        },
+        {
+          "name": "Gedling",
+          "region": "East Midlands",
+          "classF": 473,
+          "dwellings": 56097,
+          "ratePer1000": 8.43
+        },
+        {
+          "name": "Dorset",
+          "region": "South West",
+          "classF": 1591,
+          "dwellings": 189484,
+          "ratePer1000": 8.4
+        }
+      ]
+    }
+  },
+  "disclaimer": "Indicative statutory reference and planning utility only — not legal, tax, financial, or valuation advice, and not approved or endorsed by HMRC. Formal HMRC s.160 IHTA 1984 probate valuations and legal or tax advice must be obtained from an independent qualified valuer or probate solicitor."
+}
