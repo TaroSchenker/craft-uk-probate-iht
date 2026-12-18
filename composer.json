@@ -2,7 +2,7 @@
   "name": "probatevalue/craft-uk-probate-iht",
   "description": "Offline 2026/27 UK Inheritance Tax calculator, HMRC IHT400 schedule reference, and OGL v3.0 MoJ and MHCLG probate statistics Twig plugin for Craft CMS 4 & 5.",
   "type": "craft-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "homepage": "https://probatevalue.co.uk/",
   "keywords": [
@@ -42,8 +42,8 @@
   "extra": {
     "name": "UK Probate IHT & Executor Reference",
     "handle": "uk-probate-iht",
-    "developer": "Probate Value",
-    "developerUrl": "https://probatevalue.co.uk/",
+    "developer": "Known by One",
+    "developerUrl": "https://knownbyone.com",
     "documentationUrl": "https://probatevalue.co.uk/estate-valuation",
     "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-uk-probate-iht/main/CHANGELOG.md",
     "hasCpSettings": false,
